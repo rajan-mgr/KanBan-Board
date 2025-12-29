@@ -1,0 +1,39 @@
+.column-container {
+    border: 1px solid black;
+    width: 300px;
+    min-height: 400px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.c-center {
+    display: flex;
+    justify-content: center;
+}
+
+.column-container h3 {
+    background-color: lightblue;
+    position: sticky;
+    top: 0;
+    margin: 0 0 8px 0;
+    padding: 8px;
+    border-bottom: 1px solid #999;
+    border-radius: 6px 6px 0 0;
+    z-index: 10;
+}
+.input-field input{
+    margin-left:10px;
+    padding: 20px;
+}
+.input-field button{
+    cursor: pointer;
+    transition: 0.3s;
+    
+}
+.input-field button:hover{
+    transform: scale(1.2);
+}
